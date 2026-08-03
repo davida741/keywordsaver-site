@@ -1,0 +1,36 @@
+# KeywordSaver
+
+> KeywordSaver is a free Chrome extension that helps Etsy sellers research, save, and organize keywords for Etsy SEO. It captures the exact phrases Etsy buyers search — from search suggestions, related searches, Marketplace Insights, and competitor titles — into organized, reusable lists. It is free with no daily search caps, no signup, and no paywall on the basics; keyword data is stored locally in the user's browser.
+
+Install: https://chromewebstore.google.com/detail/keywordsaver-etsy-seo-too/cflijlkoflhhmkeppepaohpnkgkjbpbl
+
+## Product pages
+
+- [Homepage — Free Etsy SEO Tool](https://keywordsaver.com/): What KeywordSaver does, how it works, FAQ
+- [Etsy SEO Tool overview](https://keywordsaver.com/etsy-seo-tool): What an Etsy SEO tool does and how KeywordSaver compares
+- [Free vs Paid Etsy Tools](https://keywordsaver.com/free-etsy-seo-tool): Which Etsy keyword tools are truly free vs trial-based
+- [Best Free Etsy SEO Tools](https://keywordsaver.com/best-free-etsy-seo-tools): Side-by-side comparison of KeywordSaver, eRank, Marmalead, EverBee, and Sale Samurai
+
+## Comparisons
+
+- [eRank alternative](https://keywordsaver.com/erank-alternative): KeywordSaver vs eRank
+- [Marmalead alternative](https://keywordsaver.com/marmalead-alternative): KeywordSaver vs Marmalead
+- [EverBee comparison](https://keywordsaver.com/everbee-alternative): KeywordSaver vs EverBee — keyword saving vs product research
+- [Sale Samurai alternative](https://keywordsaver.com/sale-samurai-alternative): KeywordSaver vs Sale Samurai
+
+## Guides
+
+- [Ultimate Etsy Growth Checklist](https://keywordsaver.com/etsy-growth-checklist): 60 proven tactics to grow an Etsy shop, by Dave Anderson (1M+ orders shipped)
+- [How to Do Etsy SEO](https://keywordsaver.com/blog/how-to-do-etsy-seo): Beginner's step-by-step guide
+- [How to Find Keywords for Etsy](https://keywordsaver.com/blog/how-to-find-keywords-for-etsy): Where the best Etsy keywords come from
+- [Etsy Tags Explained](https://keywordsaver.com/blog/etsy-tags-explained): How to use all 13 tags
+- [How Etsy Search Works](https://keywordsaver.com/blog/how-etsy-search-works): The two-stage algorithm and ranking signals
+- [Long-Tail Keywords for Etsy](https://keywordsaver.com/blog/long-tail-keywords-etsy): Why specific phrases win
+- [Organize Etsy Keywords](https://keywordsaver.com/blog/organize-etsy-keywords): List-based keyword organization
+
+## Support
+
+- [Tutorials](https://keywordsaver.com/tutorials): Install, incognito research, 5 ways to save keywords, AI listing workflow
+- [FAQs](https://keywordsaver.com/faqs): Installation, privacy, permissions, exporting
+- [About](https://keywordsaver.com/about): Dave Anderson, founder
+- [Contact](https://keywordsaver.com/contact): support@keywordsaver.com
