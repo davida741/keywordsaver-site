@@ -5,6 +5,7 @@
 # www -> apex (add both domains to the Pages project for this to work)
 https://www.keywordsaver.com/* https://keywordsaver.com/:splat 301
 
-# pages.dev preview domain -> production domain (prevents duplicate indexing;
-# takes effect once keywordsaver.com is attached and live)
-https://keywordsaver-site.pages.dev/* https://keywordsaver.com/:splat 301
+# workers.dev preview domain -> production domain (prevents duplicate indexing;
+# takes effect once keywordsaver.com is attached and live). Alternatively just
+# disable the workers.dev route in the Worker's settings.
+https://keywordsaver-site.workers.dev/* https://keywordsaver.com/:splat 301
