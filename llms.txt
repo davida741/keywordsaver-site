@@ -8,6 +8,7 @@ Install: https://chromewebstore.google.com/detail/keywordsaver-etsy-seo-too/cfli
 
 - [Homepage — Free Etsy SEO Tool](https://keywordsaver.com/): What KeywordSaver does, how it works, FAQ
 - [Etsy SEO Tool overview](https://keywordsaver.com/etsy-seo-tool): What an Etsy SEO tool does and how KeywordSaver compares
+- [Etsy Tag Generator](https://keywordsaver.com/etsy-tag-generator): Build all 13 tags from real buyer searches, plus tag dos and don'ts
 - [Free vs Paid Etsy Tools](https://keywordsaver.com/free-etsy-seo-tool): Which Etsy keyword tools are truly free vs trial-based
 - [Best Free Etsy SEO Tools](https://keywordsaver.com/best-free-etsy-seo-tools): Side-by-side comparison of KeywordSaver, eRank, Marmalead, EverBee, and Sale Samurai
 
