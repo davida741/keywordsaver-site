@@ -22,6 +22,7 @@ Install: https://chromewebstore.google.com/detail/keywordsaver-etsy-seo-too/cfli
 ## Guides
 
 - [Ultimate Etsy Growth Checklist](https://keywordsaver.com/etsy-growth-checklist): 60 proven tactics to grow an Etsy shop, by Dave Anderson (1M+ orders shipped)
+- [Etsy Stats Explained](https://keywordsaver.com/blog/etsy-stats-explained): Views vs visits, impressions, conversion rate — and what each number says to fix
 - [Etsy SEO Glossary](https://keywordsaver.com/blog/etsy-seo-glossary): Plain-English definitions of 25 Etsy SEO terms
 - [Etsy Listing Optimization](https://keywordsaver.com/blog/etsy-listing-optimization): Step-by-step guide to optimizing photos, title, tags, description, attributes, and price
 - [Etsy SEO Tips](https://keywordsaver.com/blog/etsy-seo-tips): 10 practical tips to rank higher
